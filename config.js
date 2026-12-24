@@ -1,9 +1,9 @@
-// روابط التنزيل — عدّلها هنا بس لو رفعت البرامج على مكان تاني (زي GitHub Releases)
+// حالة التنزيل الحالية: ملف البرنامج غير مرفوع على الموقع بعد.
+// لذلك أزرار التجربة تفتح واتساب، ولا تشير إلى ملف غير موجود.
+// عند رفع البرنامج مستقبلاً: ضع الملف في downloads/EidTech.zip ثم فعّل الروابط في الصفحات وversion.json معاً.
 window.EIDTECH_DOWNLOADS = {
-  supermarket: "downloads/EidTech-Supermarket.zip",
-  pharmacy: "downloads/EidTech-Pharmacy.zip"
+  enabled: false,
+  supermarket: "downloads/EidTech.zip",
+  pharmacy: "downloads/EidTech.zip",
+  trialRequestUrl: "https://wa.me/201144548475"
 };
-document.querySelectorAll("[data-download]").forEach(function (a) {
-  var key = a.getAttribute("data-download");
-  if (window.EIDTECH_DOWNLOADS[key]) a.href = window.EIDTECH_DOWNLOADS[key];
-});
