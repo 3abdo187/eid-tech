@@ -45,3 +45,19 @@ details p{animation:faqIn .32s ease both}
 @media(prefers-reduced-motion:reduce){.hero,.hero::before,.hero::after,.hero .wrap::before,details p{animation:none!important}}
 
 .hero-actions-center{justify-content:center;margin-bottom:0}.hero-center{min-height:72vh;display:grid;align-items:center}.text-center{text-align:center}.hero-copy-center{margin:auto}
+
+
+/* Desktop hero/icon sizing guard (2026-12-25): explicit bounds even if an older stylesheet is cached */
+svg{width:1.25em;height:1.25em;max-width:100%;flex:0 0 auto}
+.hero-points svg{width:19px!important;height:19px!important}
+.feature-list svg{width:20px!important;height:20px!important}
+.btn svg{width:20px!important;height:20px!important}
+.menu-btn svg{width:25px!important;height:25px!important}
+.icon-box svg{width:27px!important;height:27px!important}
+.wa-float svg{width:29px!important;height:29px!important}
+.hero-showcase{min-height:500px}
+.shot-card{width:min(78%,460px);height:auto}
+.shot-card img,.product-media img,.gallery img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.page-hero .shot-card{width:min(92%,520px)}
+@media(max-width:820px){.hero-showcase{min-height:430px}.shot-card{width:min(82%,520px)}}
+@media(max-width:560px){.hero-showcase{min-height:360px}.shot-card{width:min(86%,460px)}.page-hero .shot-card{width:100%}}
