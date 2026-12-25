@@ -1,18 +1,26 @@
 {
-  "pharmacy": {
-    "download_url": "downloads/EidTech.zip",
-    "notes_ar": "اختبار تكامل شامل وإصلاح مسارات وقفل نسخة وتوحيد كود الجهاز وأداة التفعيل",
-    "version": "1.8.1",
-    "download_enabled": false,
-    "sha256": "417e6ee0792b61a51c6f76927956ed08c724aa9d8af9a362fd9fc206dbcbd8b3",
-    "signature": "OXK3XA7zgK7A53ts4yb6h87ncOTsSXGNn+iSEC+/kPzEpkSe2yocZPcD0BQt6sfY9FMFncDXAhQKq2oLCUGVCQ=="
-  },
   "supermarket": {
+    "version": "1.11.9",
     "download_url": "downloads/EidTech.zip",
-    "notes_ar": "اختبار تكامل شامل وإصلاح مسارات وقفل نسخة وتوحيد كود الجهاز وأداة التفعيل",
-    "version": "1.8.1",
     "download_enabled": false,
-    "sha256": "417e6ee0792b61a51c6f76927956ed08c724aa9d8af9a362fd9fc206dbcbd8b3",
-    "signature": "qPPPi9CfXVM9JGXMRsw+o2F4xTZeQnzhU3Lyz10XuQT5Mm/RkgaUQ8VnybYXb8KFvvRBCn9j/QDqnfPHORAuDg=="
+    "sha256": "217bf416c128da45f927e1380fcb017dd2c54a467fbb41cfa7e1ce1a20e964ef",
+    "signature": "",
+    "notes_ar": "البرنامج الموحد للسوبر ماركت والصيدلية والمطاعم والكافيهات، مع إصلاحات التفعيل ومزامنة إلغاء الاشتراك."
+  },
+  "pharmacy": {
+    "version": "1.11.9",
+    "download_url": "downloads/EidTech.zip",
+    "download_enabled": false,
+    "sha256": "217bf416c128da45f927e1380fcb017dd2c54a467fbb41cfa7e1ce1a20e964ef",
+    "signature": "",
+    "notes_ar": "البرنامج الموحد للسوبر ماركت والصيدلية والمطاعم والكافيهات، مع إصلاحات التفعيل ومزامنة إلغاء الاشتراك."
+  },
+  "restaurant": {
+    "version": "1.11.9",
+    "download_url": "downloads/EidTech.zip",
+    "download_enabled": false,
+    "sha256": "217bf416c128da45f927e1380fcb017dd2c54a467fbb41cfa7e1ce1a20e964ef",
+    "signature": "",
+    "notes_ar": "البرنامج الموحد للسوبر ماركت والصيدلية والمطاعم والكافيهات، مع إصلاحات التفعيل ومزامنة إلغاء الاشتراك."
   }
 }
