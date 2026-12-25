@@ -1,14 +1,18 @@
 {
   "pharmacy": {
     "download_url": "downloads/EidTech.zip",
-    "notes_ar": "توحيد هوية Eid Tech: أيقونة ولوجو الشركة، نقطة حمرا للإشعارات بدل الجرس، بيانات اليوم بلا سكرول، وروابط التحديث والإشعارات مربوطة من موقع الشركة",
-    "version": "1.7.0",
-    "download_enabled": false
+    "notes_ar": "اختبار تكامل شامل وإصلاح مسارات وقفل نسخة وتوحيد كود الجهاز وأداة التفعيل",
+    "version": "1.8.1",
+    "download_enabled": false,
+    "sha256": "417e6ee0792b61a51c6f76927956ed08c724aa9d8af9a362fd9fc206dbcbd8b3",
+    "signature": "OXK3XA7zgK7A53ts4yb6h87ncOTsSXGNn+iSEC+/kPzEpkSe2yocZPcD0BQt6sfY9FMFncDXAhQKq2oLCUGVCQ=="
   },
   "supermarket": {
     "download_url": "downloads/EidTech.zip",
-    "notes_ar": "نسخة موحدة 1.7.0: هوية Eid Tech موحدة مع الصيدلية، أيقونة ولوجو الشركة، نقطة حمرا للإشعارات بدل الجرس، وروابط التحديث والإشعارات مربوطة من موقع الشركة",
-    "version": "1.7.0",
-    "download_enabled": false
+    "notes_ar": "اختبار تكامل شامل وإصلاح مسارات وقفل نسخة وتوحيد كود الجهاز وأداة التفعيل",
+    "version": "1.8.1",
+    "download_enabled": false,
+    "sha256": "417e6ee0792b61a51c6f76927956ed08c724aa9d8af9a362fd9fc206dbcbd8b3",
+    "signature": "qPPPi9CfXVM9JGXMRsw+o2F4xTZeQnzhU3Lyz10XuQT5Mm/RkgaUQ8VnybYXb8KFvvRBCn9j/QDqnfPHORAuDg=="
   }
 }
