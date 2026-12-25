@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "seq": 1,
+  "issued_at": 1798224370,
+  "revoked": [
+    {"product": "PHARMACY", "serial": 10}
+  ],
+  "signature": "g8eXvKc4Rvb0dn2O5Lmr5l61mA4B1qsp65ld7WU7IQdwSpnrHYsTejlbGBZV6jYmHxGW76xdnqBz+rSpt4czAA==",
+  "signature_v2": "kDE+iko7dIfdAJDFV8wop8yP2jF303/LtLGQlOisfOnHjlAuzj4tQEAcLsWzbD0aMRwzYu4JwUWuVeg55VzdDQ=="
+}
