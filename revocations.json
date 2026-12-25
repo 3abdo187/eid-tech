@@ -1,12 +1,13 @@
 {
   "version": 2,
-  "seq": 2,
-  "issued_at": 1798226202,
+  "seq": 3,
+  "issued_at": 1798226373,
   "revoked": [
     {"product": "PHARMACY", "serial": 10},
     {"product": "PHARMACY", "serial": 11},
-    {"product": "PHARMACY", "serial": 12}
+    {"product": "PHARMACY", "serial": 12},
+    {"product": "PHARMACY", "serial": 13}
   ],
-  "signature": "FWJ3xBFFLxuCe0ztjWDLfqTA/XH+bRO9m1lleYljHOeEVxeowS8cHhdX+cy/HFtlaqPLCCfXQmjoP98ygpYNAA==",
-  "signature_v2": "UVbZDm+kSVPsWE9YQ46Y26uzzKL/DwOeeFdh1EjTcFnJmS1uqUPO3IpCEVB+gu+GEVrv9aDRUcMBszYTPS8kAA=="
+  "signature": "46nIO3o7gUHJ+8rcK/xRycNQw5pb8XwhgleWzrpBuqhuEeBx8nPTgBP3wEGEWCNPGpA16NgOa/8HTEMpoIO8Ag==",
+  "signature_v2": "WIl5hOU4Z97f3kYiX/vAhU+9Qqeugd2LlNKmUkqTZj/MPw4/Gr99gsvVe51G6WLHFuQz90C9d+qdHt23ClL/Cw=="
 }
